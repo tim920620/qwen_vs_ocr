@@ -1,0 +1,17 @@
+{
+  "num_samples": 100,
+  "qwen_only": {
+    "accuracy": 0.61,
+    "exact_match": 0.61,
+    "f1": 0.6792867658657131,
+    "anls": 0.6463958916900094,
+    "weighted_score": 0.652798815649435
+  },
+  "qwen_plus_ocr": {
+    "accuracy": 0.54,
+    "exact_match": 0.54,
+    "f1": 0.6318688033214347,
+    "anls": 0.5680126984126984,
+    "weighted_score": 0.5825760897192475
+  }
+}
